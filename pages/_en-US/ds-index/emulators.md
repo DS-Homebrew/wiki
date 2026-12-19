@@ -78,6 +78,10 @@ These are just recommended emulators and loaders that are present in TWiLight Me
     - A RAM disk maker for jEnesisDS and SNEmulDS (legacy version) is built into nds-bootstrap. You will need to create your own RAM disk for neoDS. See [Creating RAM Disks](../twilightmenu/creating-ram-disks) on how to do so
     - The reason why RAM disks are used is because these emulators' ARM7 hooks don't work properly
 
+### neoDS
+- Neo Geo ROM `.zip` archives must be converted to `.neo` format before use
+    - Use [NeoDsConvert][neodsconvert] (Windows, macOS, and Linux) to convert MAME 0.118–0.289+ arcade ROM sets and `neogeo.xml` homebrew releases into `.neo` files
+
 ### Comparison between PicoDriveTWL and jEnesisDS
 - **PicoDriveTWL**
     - Was made for DSi
@@ -124,4 +128,5 @@ These are just recommended emulators and loaders that are present in TWiLight Me
 [sugards]: https://github.com/wavemotion-dave/SugarDS
 [unlaunch]: https://problemkaputt.de/unlaunch.htm
 [neods]: https://www.gamebrew.org/wiki/NeoDS
+[neodsconvert]: https://github.com/FryGuyFlies/NeoDsConvert
 [nintellivision]: https://github.com/wavemotion-dave/NINTV-DS
